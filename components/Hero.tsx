@@ -50,8 +50,8 @@ export default function Hero() {
             animate="show"
             className="md:col-span-7"
           >
-            <motion.div variants={fadeUp} className="mb-6 text-terracotta-600">
-              <Logo className="w-16 h-16 drop-shadow-sm" />
+            <motion.div variants={fadeUp} className="mb-6">
+              <Logo className="w-24 h-24 drop-shadow-md" />
             </motion.div>
             <motion.p variants={fadeUp} className="eyebrow bg-cream-100 inline-block px-4 py-1.5 rounded-full shadow-sm text-terracotta-700">
               Est. 2024 · Slow Kitchen

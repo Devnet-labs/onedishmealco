@@ -7,11 +7,8 @@ export default function Footer() {
       <div className="container-narrow py-16">
         <div className="grid gap-12 md:grid-cols-12">
           <div className="md:col-span-5">
-            <div className="flex items-center gap-2.5 text-terracotta-600">
-              <Logo className="h-9 w-9" />
-              <span className="font-display text-lg font-semibold tracking-tight text-ink-900">
-                OneDishMealCo
-              </span>
+            <div className="flex items-center gap-2.5">
+              <Logo className="h-16 w-16" />
             </div>
             <p className="mt-5 max-w-sm text-[15px] leading-relaxed text-ink-800/70">
               One dish, cooked carefully, every day. From the heart of our
