@@ -32,11 +32,8 @@ export default function Navbar() {
       }`}
     >
       <nav className="container-narrow flex h-20 items-center justify-between">
-        <a href="#top" className="flex items-center gap-2.5 text-terracotta-600 hover:text-terracotta-500 transition-colors">
-          <Logo className="h-9 w-9" />
-          <span className="font-display text-lg font-semibold tracking-tight text-ink-900">
-            OneDishMealCo
-          </span>
+        <a href="#top" className="flex items-center gap-2.5 hover:opacity-90 transition-opacity">
+          <Logo className="h-14 w-14" />
         </a>
 
         <ul className="hidden items-center gap-9 md:flex">
